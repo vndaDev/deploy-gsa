@@ -1,0 +1,353 @@
+{
+  "language": {
+    "es": "Español",
+    "en": "English",
+    "pt": "Português"
+  },
+  "nav": {
+    "inicio": "Inicio",
+    "cursos": "Cursos",
+    "info": "Información y Conocimiento",
+    "gestion": "Gestión de Personas",
+    "mindfulness": "Mindfulness y Holística",
+    "practitioners": "Practitioners",
+    "infoTrack": "Especialista en Información",
+    "rrhhTrack": "Especialista en Gestión RRHH",
+    "holisticaTrack": "Facilitador Holístico",
+    "tienda": "Tienda",
+    "nosotros": "Nosotros",
+    "contacto": "Contacto",
+    "ingresar": "Ingresar",
+    "inscribirme": "Inscribirme"
+  },
+  "hero": {
+    "badge": "Formación con propósito",
+    "title": "Global Synergy Academy",
+    "rotatingWords": ["Conocimiento", "Trascendencia", "Transformación"],
+    "subtitle": "Plataforma de formación en archivología digital, gestión de personas y mindfulness holística cuántica. Cursos certificados con LMS interactivo.",
+    "explorar": "Explorar Cursos",
+    "verProgramas": "Ver Programas",
+    "trustLabel": "Certificado por"
+  },
+  "lineas": {
+    "title": "Tres Líneas de Investigación",
+    "subtitle": "Rutas de especialización diseñadas para potenciar tu carrera profesional",
+    "infoTitle": "Información y Conocimiento",
+    "infoDesc": "Archivología digital, bibliotecología contemporánea, arquitectura del conocimiento y competencias transversales para la era de la información.",
+    "gestionTitle": "Gestión de Personas",
+    "gestionDesc": "Liderazgo aumentado con IA, desarrollo de talento, people analytics y competencias blandas para perfiles técnicos.",
+    "mindfulnessTitle": "Mindfulness y Holística Cuántica",
+    "mindfulnessDesc": "Sanación cuántica, terapia holística integral y gestión del estrés ejecutivo con enfoque energético y cósmico.",
+    "explorar": "Explorar →"
+  },
+  "cursos": {
+    "title": "Cursos Destacados",
+    "subtitle": "Programas diseñados para tu crecimiento profesional y personal",
+    "verCurso": "Ver Curso",
+    "cupos": "Cupos",
+    "disponibles": "disponibles",
+    "instructor": "Instructor",
+    "duracion": "Duración",
+    "horas": "horas",
+    "modulos": "módulos",
+    "inscribirme": "Inscribirme Ahora",
+    "relacionados": "Cursos Relacionados",
+    "volver": "← Volver a Cursos",
+    "permanente": "Permanente",
+    "avanzada": "Avanzada",
+    "filtroTodos": "Todos",
+    "buscar": "Buscar cursos...",
+    "tipoFiltro": "Tipo",
+    "sinResultados": "No se encontraron cursos con esos filtros.",
+    "explorarTodos": "Explorar todos los cursos",
+    "data": {
+      "archivologia-digital": {
+        "title": "Archivología y Documentación Digital",
+        "description": "Preservación digital a largo plazo, blockchain documental, SGDA bajo ISO 15489 y diplomática digital.",
+        "syllabus": ["Preservación Digital y modelo OAIS", "Blockchain para integridad documental", "SGDA/EDMS bajo ISO 15489 y 30301", "Diplomática Digital y firma electrónica"]
+      },
+      "bibliotecologia-digital": {
+        "title": "Bibliotecología y Museología Contemporánea",
+        "description": "Data librarianship, museografía VR, linked open data y repositorios OAI-PMH.",
+        "syllabus": ["Data Librarianship y curaduría de datasets", "Museografía Virtual y Realidad Aumentada", "Linked Open Data (RDF, SPARQL)", "Repositorios Institucionales OAI-PMH"]
+      },
+      "competencias-transversales": {
+        "title": "Competencias Transversales para la Información",
+        "description": "Arquitectura de información, ciberseguridad, gobernanza y RPA documental.",
+        "syllabus": ["Arquitectura de la Información y UX", "Ciberseguridad para profesionales", "Gobernanza de la Información (GDPR)", "Automatización RPA documental"]
+      },
+      "arquitectura-conocimiento": {
+        "title": "Arquitectura del Conocimiento",
+        "description": "Gestión del conocimiento estratégico, modelo SECI y grafos de conocimiento.",
+        "syllabus": ["Modelo SECI de creación de conocimiento", "Mapas de conocimiento organizacional", "De descripción documental a grafos", "Taxonomías y ontologías corporativas"]
+      },
+      "liderazgo-data-driven": {
+        "title": "Liderazgo Aumentado con IA Generativa",
+        "description": "Optimización de flujos directivos con IA, people analytics y pensamiento sistémico.",
+        "syllabus": ["IA Generativa para toma de decisiones", "People Analytics predictivo", "Pensamiento de Sistemas", "Ética de datos en RRHH"]
+      },
+      "power-skills": {
+        "title": "Competencias Blandas para Perfiles Técnicos",
+        "description": "Storytelling científico, negociación ágil y liderazgo empático en equipos remotos.",
+        "syllabus": ["Comunicación de Alto Impacto", "Negociación en Entornos Ágiles", "Liderazgo Empático Remoto", "Inteligencia Emocional aplicada"]
+      },
+      "alto-rendimiento": {
+        "title": "Desarrollo Personal y Alto Rendimiento",
+        "description": "Neurociencia del liderazgo, biohacking, deep work y mindfulness ejecutivo.",
+        "syllabus": ["Neurociencia del Liderazgo", "Biohacking para productividad", "Gestión del Tiempo 4.0 (Deep Work)", "Mindfulness ejecutivo"]
+      },
+      "programa-documentalista": {
+        "title": "Programa Documentalista Digital",
+        "description": "Formación avanzada en gestión documental, metadata y preservación digital.",
+        "syllabus": ["Metadata y estándares documentales", "Preservación digital avanzada", "Blockchain y firmas digitales", "Auditoría de repositorios"]
+      },
+      "curandacion-cuantica": {
+        "title": "Sanación Cuántica Neurodivergente",
+        "description": "Terapia holística cuántica aplicada a perfiles neurodivergentes con enfoque energético.",
+        "syllabus": ["Fundamentos de física cuántica aplicada", "Registros Akásicos y sanación", "Radiestesia y kinesiología", "Sanación de alma y aura"]
+      },
+      "holistica-integral": {
+        "title": "Terapeuta Holístico Integral",
+        "description": "Formación completa en alquimia, genealogía, AND, cordones bioplasmáticos y sanación.",
+        "syllabus": ["Árbol genealógico y genealogía", "Cordones bioplasmáticos", "Sanación del alma y aura", "Alquimia y física cuántica"]
+      },
+      "mindfulness-gestion": {
+        "title": "Mindfulness para la Gestión del Estrés Ejecutivo",
+        "description": "Atención plena para reducir cortisol y mejorar claridad mental en entornos directivos.",
+        "syllabus": ["Fundamentos de atención plena", "Gestión del estrés y cortisol", "Claridad mental y enfoque", "Práctica integrada"]
+      }
+    }
+  },
+  "stats": {
+    "cursos": "Cursos",
+    "lineas": "Líneas de Investigación",
+    "enfoque": "Enfoque Práctico"
+  },
+  "testimonios": {
+    "title": "Lo que dicen nuestros estudiantes",
+    "subtitle": "Experiencias reales de la comunidad GSA",
+    "data": {
+      "carmen": {
+        "name": "Carmen R.",
+        "role": "Estudiante de Información",
+        "text": "La plataforma transformó mi forma de entender la gestión documental. Los módulos de blockchain son increíbles."
+      },
+      "jose": {
+        "name": "José M.",
+        "role": "Estudiante de Gestión",
+        "text": "El enfoque en people analytics me dio herramientas que aplico diariamente en mi equipo."
+      },
+      "ana": {
+        "name": "Ana L.",
+        "role": "Estudiante de Holística",
+        "text": "La sanación cuántica y el acompañamiento de Rebeca es una experiencia que todos deberían vivir."
+      }
+    }
+  },
+  "cta": {
+    "title": "¿Listo para transformar tu carrera?",
+    "subtitle": "Únete a Global Synergy Academy y accede a formación de vanguardia con certificación internacional.",
+    "button": "Inscríbete Ahora"
+  },
+  "footer": {
+    "tagline": "Conocimiento sin fronteras",
+    "cursos": "Cursos",
+    "gsa": "GSA",
+    "miCuenta": "Mi Cuenta",
+    "redes": "Redes",
+    "todosLosCursos": "Todos los cursos",
+    "nosotros": "Nosotros",
+    "contacto": "Contacto",
+    "tienda": "Tienda",
+    "practitioners": "Practitioners",
+    "iniciarSesion": "Iniciar Sesión",
+    "registrarse": "Registrarse",
+    "miEspacio": "Mi Espacio",
+    "credenciales": "Credenciales",
+    "copyright": "Global Synergy Academy. Todos los derechos reservados.",
+    "hecho": "Hecho con ❤️ por Global Synergy Academy"
+  },
+  "about": {
+    "title": "Sobre Global Synergy Academy",
+    "misionTitle": "Nuestra Misión",
+    "misionDesc": "Democratizar el acceso al conocimiento de vanguardia en archivología digital, gestión de personas y mindfulness holística, formando profesionales integrales para los desafíos del siglo XXI.",
+    "visionTitle": "Nuestra Visión",
+    "visionDesc": "Ser la plataforma líder en formación híbrida que integra tecnología, gestión humana y desarrollo espiritual, reconocida por la excelencia académica y la innovación educativa.",
+    "statsCursos": "Cursos",
+    "statsLineas": "Líneas de Investigación",
+    "statsCertificacion": "Certificación Oficial",
+    "timelineTitle": "Nuestra Evolución",
+    "fase1": "Fundación",
+    "fase1Desc": "Lanzamiento de plataforma con los primeros 4 cursos y certificación digital.",
+    "fase2": "Expansión",
+    "fase2Desc": "Todos los 11 cursos activos, hub Practitioners y triple línea de investigación.",
+    "fase3": "LMS",
+    "fase3Desc": "Drip content, evaluaciones automatizadas, credenciales verificables y espacio de estudiante.",
+    "fase4": "IA",
+    "fase4Desc": "Tutor IA, automatizaciones inteligentes, escalabilidad global y análisis predictivo.",
+    "heroDesc": "Formación que integra archivología digital, gestión de personas y mindfulness holística cuántica en una plataforma LMS certificada con alcance global.",
+    "timelineSubtitle": "La evolución de Global Synergy Academy hacia la excelencia educativa",
+    "instructoresSubtitle": "Profesionales con experiencia en cada línea de investigación",
+    "fase1Items": ["Lanzamiento de plataforma LMS", "4 cursos fundacionales", "Certificaciones iniciales", "Comunidad de aprendizaje"],
+    "fase2Items": ["11 cursos activos", "Practitioners Hub", "Alianzas corporativas", "Eventos y webinars"],
+    "fase3Items": ["Drip content inteligente", "Certificados automáticos", "My Space personalizado", "Seguimiento de progreso"],
+    "fase4Items": ["AI Tutor personalizado", "Automatizaciones inteligentes", "Escalamiento global", "Traducción multilenguaje"],
+    "instructores": "Nuestros Instructores"
+  },
+  "contacto": {
+    "title": "Contacto",
+    "subtitle": "Estamos aquí para ayudarte",
+    "nombre": "Nombre",
+    "email": "Correo Electrónico",
+    "asunto": "Asunto",
+    "info": "Información",
+    "soporte": "Soporte",
+    "colaboracion": "Colaboración",
+    "otro": "Otro",
+    "mensaje": "Mensaje",
+    "enviar": "Enviar Mensaje",
+    "enviado": "Mensaje enviado correctamente (demo)",
+    "infoTitle": "Información",
+    "infoDesc": "Información general sobre cursos y programas",
+    "soporteTitle": "Soporte",
+    "soporteDesc": "Ayuda técnica y resolución de problemas",
+    "colaboracionTitle": "Colaboración",
+    "colaboracionDesc": "Propuestas de alianzas y partnerships",
+    "emailLabel": "Email",
+    "telefono": "Teléfono",
+    "ubicacion": "Ubicación",
+    "ubicacionDesc": "Caracas, Venezuela — Modalidad 100% Online",
+    "social": "Redes Sociales"
+  },
+  "tienda": {
+    "title": "Tienda GSA",
+    "subtitle": "Productos digitales y físicos para complementar tu formación",
+    "agregar": "Añadir al Carrito",
+    "agregado": "Producto añadido al carrito (demo)",
+    "productos": {
+      "kit": {
+        "title": "Kit de Herramientas del Archivólogo Digital",
+        "description": "Plantillas, checklists y guías para gestión documental.",
+        "price": "$49"
+      },
+      "guia": {
+        "title": "Guía Práctica de People Analytics",
+        "description": "Métricas y dashboards para RRHH basados en evidencia.",
+        "price": "$29"
+      },
+      "journal": {
+        "title": "Journal de Mindfulness Cuántico",
+        "description": "Diario guiado de 90 días con ejercicios de sanación.",
+        "price": "$19"
+      },
+      "camiseta": {
+        "title": "Camiseta GSA — Edición Limitada",
+        "description": "Premium cotton with embroidered GSA logo.",
+        "price": "$35"
+      },
+      "cartas": {
+        "title": "Set de Cartas de Sanación Energética",
+        "description": "54 cartas con afirmaciones y ejercicios energéticos.",
+        "price": "$25"
+      },
+      "premium": {
+        "title": "Acceso Premium a Contenido Exclusivo",
+        "description": "Webinars, masterclasses y comunidad privada.",
+        "price": "$99/año"
+      }
+    }
+  },
+  "auth": {
+    "loginTitle": "Iniciar Sesión",
+    "loginSubtitle": "Accede a tu espacio de aprendizaje",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "recordarme": "Recordarme",
+    "ingresar": "Iniciar Sesión",
+    "olvidePassword": "¿Olvidaste tu contraseña?",
+    "oContinua": "o continúa con",
+    "noCuenta": "¿No tienes cuenta?",
+    "registrate": "Regístrate",
+    "exitoso": "Inicio de sesión exitoso (demo)",
+    "registerTitle": "Crear tu Cuenta",
+    "registerSubtitle": "Completa los pasos para inscribirte",
+    "paso": "Paso",
+    "datosPersonales": "Datos Personales",
+    "seleccionCurso": "Selección de Curso",
+    "pago": "Pago",
+    "nombre": "Nombre Completo",
+    "confirmarPassword": "Confirmar Contraseña",
+    "telefono": "Teléfono",
+    "seleccionarCurso": "Selecciona un curso",
+    "soloExplorar": "Solo quiero explorar",
+    "cardNumber": "Número de Tarjeta",
+    "cardExpiry": "Vencimiento",
+    "cardCvc": "CVC",
+    "cardName": "Nombre en la Tarjeta",
+    "atras": "Atrás",
+    "siguiente": "Siguiente",
+    "completar": "Completar Inscripción",
+    "completado": "Inscripción completada (demo)",
+    "yaTienesCuenta": "¿Ya tienes cuenta?",
+    "iniciaSesion": "Inicia Sesión"
+  },
+  "mySpace": {
+    "title": "Mi Espacio",
+    "bienvenido": "Bienvenido de vuelta",
+    "progresoGeneral": "Mi Progreso General",
+    "misCursos": "Mis Cursos",
+    "credenciales": "Mis Credenciales",
+    "actividadReciente": "Actividad Reciente",
+    "continuar": "Continuar",
+    "descargar": "Descargar",
+    "final": "Final",
+    "provisional": "Provisional",
+    "credencialesTitle": "Mis Credenciales",
+    "credencialesDesc": "Certificados y reconocimientos obtenidos",
+    "obtenerNueva": "Obtener Nueva Credencial",
+    "sinCredenciales": "Aún no tienes credenciales. ¡Completa un curso para obtener tu certificado!",
+    "explorarCursos": "Explorar Cursos",
+    "bienvenidoCurso": "Bienvenido al curso",
+    "seleccionaLeccion": "Selecciona una lección del menú para comenzar",
+    "comenzar": "Comenzar",
+    "lecciones": "lecciones",
+    "volver": "← Volver a Mi Espacio",
+    "cursoNoEncontrado": "Curso no encontrado",
+    "actividades": {
+      "completo": "Completaste la lección",
+      "aprobo": "Aprobaste el quiz",
+      "inicio": "Iniciaste el curso",
+      "certificado": "Certificado emitido",
+      "items": [
+        { "text": "Completaste la lección «Introducción al curso»", "time": "Hace 2 horas" },
+        { "text": "Aprobaste el quiz del Módulo 1 con 95%", "time": "Hace 1 día" },
+        { "text": "Iniciaste el curso «Liderazgo Aumentado con IA»", "time": "Hace 3 días" },
+        { "text": "Certificado emitido: Archivología Digital", "time": "Hace 5 días" }
+      ]
+    }
+  },
+  "practitioners": {
+    "title": "GSA Practitioners",
+    "subtitle": "Especialízate y certifícate en tu área",
+    "descripcion": "Elige una de nuestras tres rutas de especialización y conviértete en un profesional certificado por Global Synergy Academy.",
+    "infoTitle": "Especialista en Información",
+    "infoDesc": "Domina la archivología digital, bibliotecología contemporánea y arquitectura del conocimiento.",
+    "gestionTitle": "Especialista en Gestión RRHH",
+    "gestionDesc": "Lidera equipos con IA generativa, people analytics y desarrollo del talento.",
+    "holisticaTitle": "Facilitador Holístico",
+    "holisticaDesc": "Practica la sanación cuántica, terapia holística y gestión del estrés ejecutivo.",
+    "verPrograma": "Ver Programa",
+    "cursosDisponibles": "Cursos disponibles en esta ruta",
+    "inscribirse": "Inscribirme"
+  },
+  "instructores": {
+    "maria": { "name": "Dra. María González", "linea": "info" },
+    "carlos": { "name": "Dr. Carlos Méndez", "linea": "info" },
+    "laura": { "name": "Ing. Laura Silva", "linea": "info" },
+    "andres": { "name": "Dr. Andrés Romero", "linea": "info" },
+    "roberto": { "name": "MBA. Roberto Torres", "linea": "gestion" },
+    "ana": { "name": "Psic. Ana Flores", "linea": "gestion" },
+    "sergio": { "name": "Dr. Sergio Rivas", "linea": "gestion" },
+    "rebeca": { "name": "Facilitadora Rebeca Sanoja", "linea": "mindfulness" }
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "language": {
+    "es": "Español",
+    "en": "English",
+    "pt": "Português"
+  },
+  "nav": {
+    "inicio": "Home",
+    "cursos": "Courses",
+    "info": "Information and Knowledge",
+    "gestion": "People Management",
+    "mindfulness": "Mindfulness and Holistic",
+    "practitioners": "Practitioners",
+    "infoTrack": "Information Specialist",
+    "rrhhTrack": "HR Management Specialist",
+    "holisticaTrack": "Holistic Facilitator",
+    "tienda": "Store",
+    "nosotros": "About Us",
+    "contacto": "Contact",
+    "ingresar": "Sign In",
+    "inscribirme": "Enroll Now"
+  },
+  "hero": {
+    "badge": "Purpose-driven Education",
+    "title": "Global Synergy Academy",
+    "rotatingWords": ["Knowledge", "Transcendence", "Transformation"],
+    "subtitle": "Training platform in digital archiving, people management, and quantum holistic mindfulness. Certified courses with interactive LMS.",
+    "explorar": "Explore Courses",
+    "verProgramas": "View Programs",
+    "trustLabel": "Certified by"
+  },
+  "lineas": {
+    "title": "Three Research Lines",
+    "subtitle": "Specialization paths designed to boost your professional career",
+    "infoTitle": "Information and Knowledge",
+    "infoDesc": "Digital archiving, contemporary librarianship, knowledge architecture, and cross-cutting skills for the information age.",
+    "gestionTitle": "People Management",
+    "gestionDesc": "AI-augmented leadership, talent development, people analytics, and soft skills for technical profiles.",
+    "mindfulnessTitle": "Mindfulness and Quantum Holistic",
+    "mindfulnessDesc": "Quantum healing, holistic therapy, and executive stress management with an energetic and cosmic approach.",
+    "explorar": "Explore →"
+  },
+  "cursos": {
+    "title": "Featured Courses",
+    "subtitle": "Programs designed for your professional and personal growth",
+    "verCurso": "View Course",
+    "cupos": "Spots",
+    "disponibles": "available",
+    "instructor": "Instructor",
+    "duracion": "Duration",
+    "horas": "hours",
+    "modulos": "modules",
+    "inscribirme": "Enroll Now",
+    "relacionados": "Related Courses",
+    "volver": "← Back to Courses",
+    "permanente": "Permanent",
+    "avanzada": "Advanced",
+    "filtroTodos": "All",
+    "buscar": "Search courses...",
+    "tipoFiltro": "Type",
+    "sinResultados": "No courses found with those filters.",
+    "explorarTodos": "Explore all courses",
+    "data": {
+      "archivologia-digital": {
+        "title": "Archivology and Digital Documentation",
+        "description": "Long-term digital preservation, documentary blockchain, SGDA under ISO 15489 and digital diplomatics.",
+        "syllabus": ["Digital Preservation and OAIS Model", "Blockchain for Document Integrity", "SGDA/EDMS under ISO 15489 and 30301", "Digital Diplomatics and Electronic Signature"]
+      },
+      "bibliotecologia-digital": {
+        "title": "Librarianship and Contemporary Museology",
+        "description": "Data librarianship, VR museography, linked open data and OAI-PMH repositories.",
+        "syllabus": ["Data Librarianship and Dataset Curation", "Virtual Museography and Augmented Reality", "Linked Open Data (RDF, SPARQL)", "OAI-PMH Institutional Repositories"]
+      },
+      "competencias-transversales": {
+        "title": "Cross-cutting Skills for Information",
+        "description": "Information architecture, cybersecurity, governance and document RPA.",
+        "syllabus": ["Information Architecture and UX", "Cybersecurity for Professionals", "Information Governance (GDPR)", "Document RPA Automation"]
+      },
+      "arquitectura-conocimiento": {
+        "title": "Knowledge Architecture",
+        "description": "Strategic knowledge management, SECI model and knowledge graphs.",
+        "syllabus": ["SECI Model of Knowledge Creation", "Organizational Knowledge Maps", "From Document Description to Graphs", "Corporate Taxonomies and Ontologies"]
+      },
+      "liderazgo-data-driven": {
+        "title": "Augmented Leadership with Generative AI",
+        "description": "Optimization of management workflows with AI, people analytics and systemic thinking.",
+        "syllabus": ["Generative AI for Decision Making", "Predictive People Analytics", "Systems Thinking", "Data Ethics in HR"]
+      },
+      "power-skills": {
+        "title": "Soft Skills for Technical Profiles",
+        "description": "Scientific storytelling, agile negotiation and empathetic leadership in remote teams.",
+        "syllabus": ["High Impact Communication", "Negotiation in Agile Environments", "Remote Empathetic Leadership", "Applied Emotional Intelligence"]
+      },
+      "alto-rendimiento": {
+        "title": "Personal Development and High Performance",
+        "description": "Leadership neuroscience, biohacking, deep work and executive mindfulness.",
+        "syllabus": ["Leadership Neuroscience", "Biohacking for Productivity", "Time Management 4.0 (Deep Work)", "Executive Mindfulness"]
+      },
+      "programa-documentalista": {
+        "title": "Digital Documentalist Program",
+        "description": "Advanced training in document management, metadata and digital preservation.",
+        "syllabus": ["Metadata and Document Standards", "Advanced Digital Preservation", "Blockchain and Digital Signatures", "Repository Auditing"]
+      },
+      "curandacion-cuantica": {
+        "title": "Neurodivergent Quantum Healing",
+        "description": "Quantum holistic therapy applied to neurodivergent profiles with an energetic approach.",
+        "syllabus": ["Applied Quantum Physics Fundamentals", "Akashic Records and Healing", "Dowsing and Kinesiology", "Soul and Aura Healing"]
+      },
+      "holistica-integral": {
+        "title": "Integral Holistic Therapist",
+        "description": "Complete training in alchemy, genealogy, DNA, bioplasmic cords and healing.",
+        "syllabus": ["Family Tree and Genealogy", "Bioplasmic Cords", "Soul and Aura Healing", "Alchemy and Quantum Physics"]
+      },
+      "mindfulness-gestion": {
+        "title": "Mindfulness for Executive Stress Management",
+        "description": "Mindfulness to reduce cortisol and improve mental clarity in executive environments.",
+        "syllabus": ["Mindfulness Fundamentals", "Stress and Cortisol Management", "Mental Clarity and Focus", "Integrated Practice"]
+      }
+    }
+  },
+  "stats": {
+    "cursos": "Courses",
+    "lineas": "Research Lines",
+    "enfoque": "Practical Focus"
+  },
+  "testimonios": {
+    "title": "What Our Students Say",
+    "subtitle": "Real experiences from the GSA community",
+    "data": {
+      "carmen": {
+        "name": "Carmen R.",
+        "role": "Information Student",
+        "text": "The platform transformed my understanding of document management. The blockchain modules are incredible."
+      },
+      "jose": {
+        "name": "José M.",
+        "role": "Management Student",
+        "text": "The focus on people analytics gave me tools I apply daily in my team."
+      },
+      "ana": {
+        "name": "Ana L.",
+        "role": "Holistic Student",
+        "text": "The quantum healing and Rebeca's guidance is an experience everyone should have."
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to transform your career?",
+    "subtitle": "Join Global Synergy Academy and access cutting-edge training with international certification.",
+    "button": "Enroll Now"
+  },
+  "footer": {
+    "tagline": "Knowledge without borders",
+    "cursos": "Courses",
+    "gsa": "GSA",
+    "miCuenta": "My Account",
+    "redes": "Social",
+    "todosLosCursos": "All courses",
+    "nosotros": "About Us",
+    "contacto": "Contact",
+    "tienda": "Store",
+    "practitioners": "Practitioners",
+    "iniciarSesion": "Sign In",
+    "registrarse": "Register",
+    "miEspacio": "My Space",
+    "credenciales": "Credentials",
+    "copyright": "Global Synergy Academy. All rights reserved.",
+    "hecho": "Made with ❤️ by Global Synergy Academy"
+  },
+  "about": {
+    "title": "About Global Synergy Academy",
+    "misionTitle": "Our Mission",
+    "misionDesc": "Democratize access to cutting-edge knowledge in digital archiving, people management, and holistic mindfulness, training comprehensive professionals for 21st-century challenges.",
+    "visionTitle": "Our Vision",
+    "visionDesc": "To be the leading hybrid training platform integrating technology, human management, and spiritual development, recognized for academic excellence and educational innovation.",
+    "statsCursos": "Courses",
+    "statsLineas": "Research Lines",
+    "statsCertificacion": "Official Certification",
+    "timelineTitle": "Our Evolution",
+    "fase1": "Foundation",
+    "fase1Desc": "Platform launch with the first 4 courses and digital certification.",
+    "fase2": "Expansion",
+    "fase2Desc": "All 11 courses active, Practitioners hub, and three research lines.",
+    "fase3": "LMS",
+    "fase3Desc": "Drip content, automated assessments, verifiable credentials, and student space.",
+    "fase4": "AI",
+    "fase4Desc": "AI tutor, intelligent automations, global scalability, and predictive analytics.",
+    "heroDesc": "Training that integrates digital archiving, people management and quantum holistic mindfulness in a certified LMS platform with global reach.",
+    "timelineSubtitle": "The evolution of Global Synergy Academy towards educational excellence",
+    "instructoresSubtitle": "Professionals with experience in each research line",
+    "fase1Items": ["LMS platform launch", "4 foundational courses", "Initial certifications", "Learning community"],
+    "fase2Items": ["11 active courses", "Practitioners Hub", "Corporate alliances", "Events and webinars"],
+    "fase3Items": ["Smart drip content", "Automatic certificates", "Personalized My Space", "Progress tracking"],
+    "fase4Items": ["Personalized AI Tutor", "Smart automations", "Global scaling", "Multi-language translation"],
+    "instructores": "Our Instructors"
+  },
+  "contacto": {
+    "title": "Contact Us",
+    "subtitle": "We are here to help you",
+    "nombre": "Name",
+    "email": "Email",
+    "asunto": "Subject",
+    "info": "Information",
+    "soporte": "Support",
+    "colaboracion": "Collaboration",
+    "otro": "Other",
+    "mensaje": "Message",
+    "enviar": "Send Message",
+    "enviado": "Message sent successfully (demo)",
+    "infoTitle": "Information",
+    "infoDesc": "General information about courses and programs",
+    "soporteTitle": "Support",
+    "soporteDesc": "Technical help and issue resolution",
+    "colaboracionTitle": "Collaboration",
+    "colaboracionDesc": "Partnership proposals and alliances",
+    "emailLabel": "Email",
+    "telefono": "Phone",
+    "ubicacion": "Location",
+    "ubicacionDesc": "Caracas, Venezuela — 100% Online",
+    "social": "Social Media"
+  },
+  "tienda": {
+    "title": "GSA Store",
+    "subtitle": "Digital and physical products to complement your training",
+    "agregar": "Add to Cart",
+    "agregado": "Product added to cart (demo)",
+    "productos": {
+      "kit": {
+        "title": "Digital Archivologist Toolkit",
+        "description": "Templates, checklists and guides for document management.",
+        "price": "$49"
+      },
+      "guia": {
+        "title": "Practical Guide to People Analytics",
+        "description": "Metrics and dashboards for evidence-based HR.",
+        "price": "$29"
+      },
+      "journal": {
+        "title": "Quantum Mindfulness Journal",
+        "description": "90-day guided journal with healing exercises.",
+        "price": "$19"
+      },
+      "camiseta": {
+        "title": "GSA T-Shirt — Limited Edition",
+        "description": "Premium cotton with embroidered GSA logo.",
+        "price": "$35"
+      },
+      "cartas": {
+        "title": "Energy Healing Card Set",
+        "description": "54 cards with affirmations and energy exercises.",
+        "price": "$25"
+      },
+      "premium": {
+        "title": "Premium Access to Exclusive Content",
+        "description": "Webinars, masterclasses and private community.",
+        "price": "$99/yr"
+      }
+    }
+  },
+  "auth": {
+    "loginTitle": "Sign In",
+    "loginSubtitle": "Access your learning space",
+    "email": "Email",
+    "password": "Password",
+    "recordarme": "Remember me",
+    "ingresar": "Sign In",
+    "olvidePassword": "Forgot your password?",
+    "oContinua": "or continue with",
+    "noCuenta": "Don't have an account?",
+    "registrate": "Register",
+    "exitoso": "Login successful (demo)",
+    "registerTitle": "Create Your Account",
+    "registerSubtitle": "Complete the steps to enroll",
+    "paso": "Step",
+    "datosPersonales": "Personal Information",
+    "seleccionCurso": "Course Selection",
+    "pago": "Payment",
+    "nombre": "Full Name",
+    "confirmarPassword": "Confirm Password",
+    "telefono": "Phone",
+    "seleccionarCurso": "Select a course",
+    "soloExplorar": "I just want to explore",
+    "cardNumber": "Card Number",
+    "cardExpiry": "Expiry",
+    "cardCvc": "CVC",
+    "cardName": "Name on Card",
+    "atras": "Back",
+    "siguiente": "Next",
+    "completar": "Complete Enrollment",
+    "completado": "Enrollment completed (demo)",
+    "yaTienesCuenta": "Already have an account?",
+    "iniciaSesion": "Sign In"
+  },
+  "mySpace": {
+    "title": "My Space",
+    "bienvenido": "Welcome back",
+    "progresoGeneral": "My Overall Progress",
+    "misCursos": "My Courses",
+    "credenciales": "My Credentials",
+    "actividadReciente": "Recent Activity",
+    "continuar": "Continue",
+    "descargar": "Download",
+    "final": "Final",
+    "provisional": "Provisional",
+    "credencialesTitle": "My Credentials",
+    "credencialesDesc": "Certificates and recognitions obtained",
+    "obtenerNueva": "Get New Credential",
+    "sinCredenciales": "You don't have credentials yet. Complete a course to get your certificate!",
+    "explorarCursos": "Explore Courses",
+    "bienvenidoCurso": "Welcome to the course",
+    "seleccionaLeccion": "Select a lesson from the menu to begin",
+    "comenzar": "Start",
+    "lecciones": "lessons",
+    "volver": "← Back to My Space",
+    "cursoNoEncontrado": "Course not found",
+    "actividades": {
+      "completo": "You completed the lesson",
+      "aprobo": "You passed the quiz",
+      "inicio": "You started the course",
+      "certificado": "Certificate issued",
+      "items": [
+        { "text": "You completed the lesson «Course Introduction»", "time": "2 hours ago" },
+        { "text": "You passed Module 1 quiz with 95%", "time": "1 day ago" },
+        { "text": "You started the course «Augmented Leadership with AI»", "time": "3 days ago" },
+        { "text": "Certificate issued: Digital Archivology", "time": "5 days ago" }
+      ]
+    }
+  },
+  "practitioners": {
+    "title": "GSA Practitioners",
+    "subtitle": "Specialize and get certified in your area",
+    "descripcion": "Choose one of our three specialization tracks and become a certified professional by Global Synergy Academy.",
+    "infoTitle": "Information Specialist",
+    "infoDesc": "Master digital archiving, contemporary librarianship, and knowledge architecture.",
+    "gestionTitle": "HR Management Specialist",
+    "gestionDesc": "Lead teams with generative AI, people analytics, and talent development.",
+    "holisticaTitle": "Holistic Facilitator",
+    "holisticaDesc": "Practice quantum healing, holistic therapy, and executive stress management.",
+    "verPrograma": "View Program",
+    "cursosDisponibles": "Courses available in this track",
+    "inscribirse": "Enroll"
+  },
+  "instructores": {
+    "maria": { "name": "Dr. María González", "linea": "info" },
+    "carlos": { "name": "Dr. Carlos Méndez", "linea": "info" },
+    "laura": { "name": "Eng. Laura Silva", "linea": "info" },
+    "andres": { "name": "Dr. Andrés Romero", "linea": "info" },
+    "roberto": { "name": "MBA Roberto Torres", "linea": "gestion" },
+    "ana": { "name": "Psych. Ana Flores", "linea": "gestion" },
+    "sergio": { "name": "Dr. Sergio Rivas", "linea": "gestion" },
+    "rebeca": { "name": "Facilitator Rebeca Sanoja", "linea": "mindfulness" }
+  }
+}
